@@ -1,0 +1,30 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0ff;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    color: royalblue;
+}
+
+h3 {
+    color: #333;
+}
+
+p {
+    background-color: #f1f1f1;
+    padding: 12px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+}
